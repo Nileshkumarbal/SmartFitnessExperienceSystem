@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SmartFitX - Recommendations</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .container {
+            margin-top: 50px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            background-color: #fff;
+        }
+        .result-title {
+            font-weight: bold;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center">SmartFitX - Your Personalized Recommendations</h1>
+
+        <div class="mt-4">
+            <h4 class="result-title">Exercises:</h4>
+            <p>{{ recommendations['Exercises'] }}</p>
+        </div>
+
+        <div class="mt-4">
+            <h4 class="result-title">Equipment:</h4>
+            <p>{{ recommendations['Equipment'] }}</p>
+        </div>
+
+        <div class="mt-4">
+            <h4 class="result-title">Diet:</h4>
+            <p>{{ recommendations['Diet'] }}</p>
+        </div>
+
+        <div class="mt-4">
+            <h4 class="result-title">Recommendation:</h4>
+            <p>{{ recommendations['Recommendation'] }}</p>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="/" class="btn btn-primary">Go Back</a>
+        </div>
+    </div>
+</body>
+</html>
